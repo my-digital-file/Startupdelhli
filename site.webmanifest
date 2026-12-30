@@ -1,0 +1,17 @@
+{
+  "name": "Startup Delhi — स्टार्टअप करो दिल्ली",
+  "short_name": "Startup Delhi",
+  "description": "दिल्ली NCR व भारत में अपना स्टार्टअप शुरू करें: 65+ स्टार्टअप आइडिया, एजेंसी सेटअप, Tech/AI, Pvt Ltd, LLP, GST, DPIIT रजिस्ट्रेशन और फंडिंग सपोर्ट।",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F8F7F3",
+  "theme_color": "#14191F",
+  "lang": "hi-IN",
+  "icons": [
+    {
+      "src": "dinesh-dp.jpg",
+      "sizes": "192x192",
+      "type": "image/jpeg"
+    }
+  ]
+}

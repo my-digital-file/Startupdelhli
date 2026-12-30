@@ -1,0 +1,14 @@
+# robots.txt for Startup Delhi (स्टार्टअप करो दिल्ली)
+# Replace "my-digital-file.github.io/Startupdelhli" with your actual GitHub Pages URL or custom domain
+
+User-agent: *
+Allow: /
+Disallow: /private/
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+Sitemap: https://my-digital-file.github.io/Startupdelhli/sitemap.xml
